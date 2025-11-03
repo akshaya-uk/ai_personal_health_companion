@@ -13,7 +13,7 @@ except FileNotFoundError:
 
 # --- Configure Gemini API ---
 # IMPORTANT: Replace "YOUR_API_KEY_HERE" with your actual key.
-genai.configure(api_key="AIzaSyDjI7m92GhPmmHMCUd7CUKKnaQV_fDAwck") 
+genai.configure(api_key="enter api key") 
 
 # --- Configure Text-to-Speech Engine ---
 engine = pyttsx3.init()
